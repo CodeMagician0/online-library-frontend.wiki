@@ -1,0 +1,1 @@
+Data for testing is mocked by [Mock Service Worker](https://github.com/mswjs/msw) under src/__tests__ directory
